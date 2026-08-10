@@ -4,14 +4,15 @@
 
 Murray Z. Frank · Carlson School of Management, University of Minnesota
 
-The book is at: https://github.com/mzfrank/ECF/blob/main/ECF_2026_May.pdf
+The book is at: https://github.com/mzfrank/ECF/blob/main/ECF.pdf
+
 ---
 
 ## What this book is
 
 This book is still a work in progress. It grew out of graduate empirical corporate finance teaching at the Carlson School. I have taught this regularly since 2009. The aim is to help the student build judgment and a toolkit as they move from being a consumer of research to becoming a producer. 
 
-The materials covered are central to the empirical corporate finance literature. This book is written because there is no graduate level empirical corporate finance textbook. So over the years I wrote many handouts and teaching materials. Here I draw them together as a single coherent project.  This book covers what a corporate finance researcher should know about both the structural and the causal traditions and how to choose between them. That is the gap this book aims to fill. There has been variation for year to year in what topics are covered. Partly that reflects changes in the literature. As a result there are more chapters in the
+The materials covered are central to the empirical corporate finance literature. This book is written because there is no graduate level empirical corporate finance textbook. So over the years I wrote many handouts and teaching materials. Here I draw them together as a single coherent project.  This book covers what a corporate finance researcher should know about both the structural and the causal traditions and how to choose between them. That is the gap this book aims to fill. There has been variation from year to year in what topics are covered. Partly that reflects changes in the literature. As a result there are more chapters in the
 book than I actually assign in class.
 
 Every empirical paper in corporate finance is trying to recover one of a small number of objects. It may be a descriptive regularity, a prediction, a causal effect, a structural primitive, or a counterfactual. 
@@ -23,7 +24,7 @@ A second idea runs through the applications. The chapters on investment, financi
 This book treats them instead as connected margins of one object. It is the shadow value of internal funds, the multiplier on the firm's budget constraint in any dynamic model where external finance is 
 costly. The structural tradition estimates that object and the frictions behind it. The causal tradition identifies how behavior at one margin responds when a shock moves the value of internal funds for 
 some population of firms. Read through this common object, papers that look unrelated turn out to be studying different sides of the same mechanism. Where the framing organizes a literature cleanly, the 
-book lets it work. Where it does not properly unify topics I do not try to fore it. 
+book lets it work. Where it does not properly unify topics I do not try to force it. 
 
 ## Who it is for
 
@@ -37,18 +38,18 @@ companion. Princeton university press; and by Cochrane, 2009. Asset pricing: Rev
 
 ## How it is organized
 
-**Part I — Frameworks.** Required reading for everyone. The structural versus causal distinction and the identification logic that follows from it are used in every later chapter.
+**Part I: Frameworks.** Required reading for everyone. The structural versus causal distinction and the identification logic that follows from it are used in every later chapter.
 - Structural and Causal Approaches
 - Identification
 
-**Part II — Methods.** Widely used tools, readable in order or as reference. Each connects explicitly back to Part I.
+**Part II: Methods.** Widely used tools, readable in order or as reference. Each connects explicitly back to Part I.
 - Panel Data
 - Event Studies
 - Instrumental Variables
 - Difference-in-Differences
 - Machine Learning
 
-**Part III — Applications.** The first four chapters study connected margins of the same object. The rest turn to other important corporate finance topics. 
+**Part III: Applications.** The first four chapters study connected margins of the same object. The rest turn to other important corporate finance topics. 
 Each chapter presupposes Part I and makes use of the methods in Part II but is otherwise self contained.
 - Investment
 - Financial Constraints
@@ -77,9 +78,39 @@ throughout, so a reader who runs the code sees the same numbers that appear in t
 
 ## What is in this repository
 
-- For now: the manuscript (compiled PDF). 
+- For now: the manuscript (compiled PDF) and the license.
 - Eventually: the **Code Companion**, which collects the code in book order and is meant to be read alongside the relevant chapters.
 - Eventually: the **replication archive**: the full runnable code, the data construction pipelines, and the Stata and Python replication files that produce the tables and figures.
+
+`ECF.pdf` is the current build and is the stable link to use. `ECF_2026_May.pdf` is an earlier dated snapshot, kept so that links already in circulation keep working.
+
+## License
+
+The book is free to read and free to teach from. Instructors may use it in their courses and distribute unmodified copies of the PDF to their enrolled students. Copyright is retained: the materials may not be sold, republished, or redistributed in modified form without written permission. The code, when it is posted here, will be under the MIT License.
+
+Licensed vendor data is not included. Compustat, CRSP, and other WRDS extracts are not redistributed with these materials, and readers who want to rebuild the panels need their own institutional access.
+
+Full terms in [LICENSE.md](LICENSE.md).
+
+## Citation
+
+Plain text:
+
+> Frank, Murray Z. (2026). *Empirical Corporate Finance: Foundations and
+> Applications*. Manuscript in progress.
+> https://github.com/mzfrank/ECF
+
+BibTeX:
+
+```bibtex
+@unpublished{frank2026empirical,
+  author = {Frank, Murray Z.},
+  title  = {Empirical Corporate Finance: Foundations and Applications},
+  year   = {2026},
+  note   = {Manuscript in progress},
+  url    = {https://github.com/mzfrank/ECF},
+}
+```
 
 ## Scope
 
