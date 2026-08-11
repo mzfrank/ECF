@@ -82,7 +82,7 @@ throughout, so a reader who runs the code sees the same numbers that appear in t
 - Eventually: the **Code Companion**, which collects the code in book order and is meant to be read alongside the relevant chapters.
 - Eventually: the **replication archive**: the full runnable code, the data construction pipelines, and the Stata and Python replication files that produce the tables and figures.
 
-`ECF.pdf` is the current build and is the stable link to use. `ECF_2026_May.pdf` is an earlier dated snapshot, kept so that links already in circulation keep working.
+`ECF.pdf` is the current build and is the stable link to use.
 
 ## License
 
