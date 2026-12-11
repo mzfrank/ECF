@@ -5,6 +5,7 @@
 Murray Z. Frank · Carlson School of Management, University of Minnesota
 
 The book is at: https://github.com/mzfrank/ECF/blob/main/ECF.pdf
+The Code Companion is at: https://github.com/mzfrank/ECF/blob/main/ECF_Companion.pdf
 
 ---
 
@@ -78,9 +79,9 @@ throughout, so a reader who runs the code sees the same numbers that appear in t
 
 ## What is in this repository
 
-- For now: the manuscript (compiled PDF) and the license.
-- Eventually: the **Code Companion**, which collects the code in book order and is meant to be read alongside the relevant chapters.
-- Eventually: the **replication archive**: the full runnable code, the data construction pipelines, and the Stata and Python replication files that produce the tables and figures.
+- `ECF.pdf`: the manuscript (draft of December 11, 2026).
+- `ECF_Companion.pdf`: the Code Companion, which shows how every table and figure in the book is produced, in book order.
+- Later: the replication archive (the scripts, data-build pipelines, and Python and Stata files the Companion describes). It will be posted when this round of revisions is complete.
 
 `ECF.pdf` is the current build and is the stable link to use.
 
